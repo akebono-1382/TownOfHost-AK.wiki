@@ -167,6 +167,7 @@
 <summary>ニュートラル陣営</summary>
 <h4>TOH-Aで追加された役職</h4>
 <ul>
+　<li>[[ハボック]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
