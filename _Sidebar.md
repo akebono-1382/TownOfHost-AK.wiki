@@ -1,5 +1,7 @@
 [Home](https://github.com/akebono-1382/TownOfHost-AK/wiki/)<br>
 
+[[提案について]]
+[[技術的に可能なこと、できないこと]]
 
 ***
 
