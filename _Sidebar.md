@@ -10,6 +10,7 @@
 <summary>インポスター陣営</summary>
 <h4>TOH-Aで追加された役職</h4>
 <ul>
+  <li>[[フローリスト]]</li>
 </ul>
 
 <h4>TOH・TOHKの役職</h4>
