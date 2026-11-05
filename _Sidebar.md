@@ -1,5 +1,6 @@
 [Home](https://github.com/akebono-1382/TownOfHost-AK/wiki/)<br>
 
+[[ペットトリガー]]<br>
 [[提案について]]<br>
 
 ***
