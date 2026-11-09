@@ -5,14 +5,18 @@
 
 ***
 
-
 ### [[役職一覧]]
 <details close>
 <summary>インポスター陣営</summary>
+<h4>TOH-Aで仕様が変更された役職</h4>
+<ul>
+  <li>[イビルマジック(旧マジシャン)](https://github.com/akebono-1382/TownOfHost-AK/wiki/イビルマジック)</li>
+</ul>
 <h4>TOH-Aで追加された役職</h4>
 <ul>
   <li>[[フローリスト]]</li>
   <li>[[クローナー]]</li>
+  <li>[[マジシャン]]</li>
 </ul>
 
 <h4>TOH・TOHKの役職</h4>
@@ -33,7 +37,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルブレンダー">イビルブレンダー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バルーナー">バルーナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔">爆弾魔</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジシャン">マジシャン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プロボーラー">プロボーラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テレポートキラー">テレポートキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/花火職人">花火職人</a></li>
@@ -199,7 +202,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェフ">シェフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ペスト医師">ペスト医師</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カースメーカー">カースメーカー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジェスター">ジェスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エクスキューショナー">エクスキューショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マドンナ">マドンナ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マスメディア">マスメディア</a></li>
@@ -209,9 +211,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バンカー">バンカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミッショナー">ミッショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/妖狐">妖狐</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オポチュニスト">オポチュニスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/怪盗">怪盗</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テロリスト">テロリスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/裏切者">裏切者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シュレディンガーの猫">シュレディンガーの猫</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/藁人形">藁人形</a></li>
