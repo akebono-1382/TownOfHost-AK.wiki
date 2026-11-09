@@ -10,7 +10,7 @@
 <summary>インポスター陣営</summary>
 <h4>TOH-Aで仕様が変更された役職</h4>
 <ul>
-  <li>[イビルマジック(旧マジシャン)](https://github.com/akebono-1382/TownOfHost-AK/wiki/イビルマジック)</li>
+  <li>[イビルマジック（旧マジシャン）](https://github.com/akebono-1382/TownOfHost-AK/wiki/イビルマジック)</li>
 </ul>
 <h4>TOH-Aで追加された役職</h4>
 <ul>
