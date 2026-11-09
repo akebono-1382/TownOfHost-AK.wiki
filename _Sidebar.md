@@ -12,6 +12,7 @@
 <h4>TOH-Aで追加された役職</h4>
 <ul>
   <li>[[フローリスト]]</li>
+  <li>[[クローナー]]</li>
 </ul>
 
 <h4>TOH・TOHKの役職</h4>
@@ -107,6 +108,7 @@
 <summary>クルーメイト陣営</summary>
 <h4>TOH-Aで追加された役職</h4>
 <ul>
+  <li>[[議論マスター]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
@@ -168,8 +170,17 @@
 
 <details close>
 <summary>ニュートラル陣営</summary>
+<h4>TOH-Aで仕様が変更された役職</h4>
+<ul>
+  <li>[[オポチュニスト]</li>
+  <li>[[テロリスト]]</li>
+  <li>[[ジェスター]]</li>
+</ul>
 <h4>TOH-Aで追加された役職</h4>
 <ul>
+  <li>[[ユサーパー]]</li>
+  <li>[[コアラ]]</li>
+  <li>[[アリス]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
