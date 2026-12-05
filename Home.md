@@ -12,5 +12,3 @@ TOH-Aで起きたバグは本家や他MODには報告しないでまずはAKに�
 また、TOH-Aに関する質問、バグ報告は基本、[DiscordServer](https://discord.gg/uMmFRpGHgt)でのみ受け付けております。<br>
 
 機能面などを開発者にDMで聞くのは超大迷惑なので基本おやめください。<br>
-
-## 概要
