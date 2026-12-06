@@ -11,12 +11,20 @@
 <h4>TOH-Aで仕様が変更された役職</h4>
 <ul>
   <li><a href="https://github.com/akebono-1382/TownOfHost-AK/wiki/イビルマジック">イビルマジック(旧マジシャン)</a></li>
+  <li>[[記憶喪失者]]</li>
 </ul>
 <h4>TOH-Aで追加された役職</h4>
 <ul>
+  <li>[[イビルスワッパー]]</li>
+  <li>[[イビルウォーカー]]</li>
   <li>[[フローリスト]]</li>
+  <li>[[ロケット]]</li>
   <li>[[クローナー]]</li>
   <li>[[マジシャン]]</li>
+  <li>[[タイムリーパー]]</li>
+  <li>[[ベントロッカー]]</li>
+  <li>[[アンダードッグ]]</li>
+  <li>[[ヘイトキラー]]</li>
 </ul>
 
 <h4>TOH・TOHKの役職</h4>
@@ -111,7 +119,8 @@
 <summary>クルーメイト陣営</summary>
 <h4>TOH-Aで追加された役職</h4>
 <ul>
-  <li>[[議論マスター]]</li>
+  <li>[[霊媒師]]</li>
+  <li>[[レコーダー]]</li>
 </ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
@@ -181,7 +190,6 @@
 </ul>
 <h4>TOH-Aで追加された役職</h4>
 <ul>
-  <li>[[ユサーパー]]</li>
   <li>[[コアラ]]</li>
   <li>[[アリス]]</li>
 </ul>
@@ -231,9 +239,10 @@
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドライバーとブレイド">ドライバーとブレイド</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アサシンとマーリン">アサシンとマーリン</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/愚か者と鵺">愚か者と鵺</a></li>
+   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/徒党">徒党</a></li>
+   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/双子">双子</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/片思い">片思い</a></li>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラバーズ">ラバーズ</a></li>
-   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/双子">双子</a></li>
 </ul>
 </details>
 
@@ -242,6 +251,8 @@
 <h4>TOH-Aで追加された属性</h4>
 ==Buff==
 <ul>
+  <li>[[カルテ]]</li>
+  <li>[[ロイヤル]]</li>
   <li>[[トラッピング]]</li>
 </ul>
 ==Debuff==
@@ -251,11 +262,7 @@
 <h4>TOH・TOHKの属性</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/徒党">徒党</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/天邪鬼">天邪鬼</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストインポスター">ラストインポスター</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストニュートラル">ラストニュートラル</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワークホース">ワークホース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタック">スタック</a></li>
 </ul>
 ==Buff==
@@ -264,6 +271,8 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シリアル">シリアル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジックハンド">マジックハンド</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/コネクティング">コネクティング</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストインポスター">ラストインポスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストニュートラル">ラストニュートラル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォッチング">ウォッチング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プラスポート">プラスポート</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイブレーカー">タイブレーカー</a></li>
@@ -286,6 +295,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/一匹狼">一匹狼</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ノットヴォウター">ノットヴォウター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イレクター">イレクター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワークホース">ワークホース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インフォプアー">インフォプアー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ノンレポート">ノンレポート</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サングラス">サングラス</a></li>
